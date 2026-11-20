@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pilot training stages, learning topics and structured training questions.">
+  <title>Pilot Training | AeroTrack</title>
+</head>
+<body>
+  <header>
+    <p><strong>AeroTrack</strong> — Aviation Information System</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="training.html" aria-current="page">Pilot Training</a></li>
+        <li><a href="logbook.html">Flight Logbook</a></li>
+        <li><a href="flight-hours.html">Flight Hours</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Pilot Training</h1>
+      <p>Pilot training combines classroom learning, practical instruction and supervised flight experience. Requirements vary by country and aviation authority.</p>
+      <figure>
+        <img src="../images/training.jpg" alt="Small aircraft used for flight training" width="550">
+        <figcaption>Training aircraft and structured flight instruction.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Training stages</h2>
+      <ol>
+        <li><strong>Ground study:</strong> Learn weather, navigation and aircraft knowledge.</li>
+        <li><strong>Basic flight instruction:</strong> Develop aircraft-handling skills under qualified supervision.</li>
+        <li><strong>Practice and review:</strong> Progress through structured instruction and feedback.</li>
+        <li><strong>Assessment:</strong> Complete the checks required by the applicable training program.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Core training topics</h2>
+      <table border="1">
+        <caption>Pilot learning topics</caption>
+        <thead>
+          <tr><th scope="col">Topic</th><th scope="col">Learning focus</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Aircraft knowledge</td><td>Aircraft parts and basic systems.</td></tr>
+          <tr><td>Meteorology</td><td>Weather information and flight planning.</td></tr>
+          <tr><td>Navigation</td><td>Maps, direction and route planning.</td></tr>
+          <tr><td>Communication</td><td>Clear and standard aviation communication.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Training inquiry</h2>
+      <p>Enter a training topic or question for future system integration.</p>
+      <form action="#" method="get">
+        <p><label for="trainee-name">Full name:</label><br><input type="text" id="trainee-name" name="name" autocomplete="name" required></p>
+        <p><label for="trainee-email">Email address:</label><br><input type="email" id="trainee-email" name="email" autocomplete="email" required></p>
+        <p><label for="training-topic">Topic of interest:</label><br>
+          <select id="training-topic" name="topic">
+            <option value="aircraft">Aircraft knowledge</option>
+            <option value="weather">Meteorology</option>
+            <option value="navigation">Navigation</option>
+            <option value="communication">Communication</option>
+          </select>
+        </p>
+        <p><label for="training-question">Question:</label><br><textarea id="training-question" name="question" rows="4" cols="40"></textarea></p>
+        <button type="submit">Submit inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>AeroTrack</strong> — Aviation Information System</p>
+  </footer>
+</body>
+</html>
