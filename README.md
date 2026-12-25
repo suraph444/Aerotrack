@@ -1,6 +1,6 @@
 # AeroTrack – Aviation Information System
 
-AeroTrack is an HTML-only aviation information system organized around pilot training, flight records, flight-hour summaries and learning resources.
+AeroTrack is a responsive aviation information site organized around pilot training, flight records, flight-hour summaries and learning resources.
 
 ## Pages
 
@@ -15,6 +15,7 @@ AeroTrack is an HTML-only aviation information system organized around pilot tra
 ## Technologies
 
 - HTML5
+- CSS3 with a shared responsive stylesheet (`css/styles.css`)
 - No CSS framework
 - No JavaScript framework
 - Local images stored in the `images` folder

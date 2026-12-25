@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="AeroTrack aviation information system for pilot training, flight records and learning resources.">
   <title>Home | AeroTrack</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header>
@@ -23,7 +24,7 @@
   </header>
 
   <main>
-    <section>
+    <section class="page-hero page-hero--image">
       <h1>Aviation training and record keeping</h1>
       <p>AeroTrack brings training, flight records and aviation learning resources into one organized system.</p>
       <figure>
@@ -39,11 +40,35 @@
 
     <section>
       <h2>System sections</h2>
-      <ul>
-        <li><a href="pages/training.html">Pilot Training</a> — review stages and learning topics.</li>
-        <li><a href="pages/logbook.html">Flight Logbook</a> — view flight record fields and entries.</li>
-        <li><a href="pages/flight-hours.html">Flight Hours</a> — understand flight-time categories and totals.</li>
-        <li><a href="pages/resources.html">Resources</a> — access aviation terms and trusted external resources.</li>
+      <ul class="module-grid">
+        <li>
+          <a class="module-card" href="pages/training.html">
+            <strong>Pilot Training</strong>
+            <span>Review training stages and core learning topics.</span>
+            <span class="module-card__action">Explore section</span>
+          </a>
+        </li>
+        <li>
+          <a class="module-card" href="pages/logbook.html">
+            <strong>Flight Logbook</strong>
+            <span>View flight records, routes and logbook fields.</span>
+            <span class="module-card__action">Explore section</span>
+          </a>
+        </li>
+        <li>
+          <a class="module-card" href="pages/flight-hours.html">
+            <strong>Flight Hours</strong>
+            <span>Understand flight-time categories and totals.</span>
+            <span class="module-card__action">Explore section</span>
+          </a>
+        </li>
+        <li>
+          <a class="module-card" href="pages/resources.html">
+            <strong>Resources</strong>
+            <span>Find aviation terminology and learning resources.</span>
+            <span class="module-card__action">Explore section</span>
+          </a>
+        </li>
       </ul>
     </section>
 
@@ -55,7 +80,7 @@
 
   <footer>
     <p><strong>AeroTrack</strong> — Aviation Information System</p>
-    <p>HTML-only system interface.</p>
+    <p>Aviation information, thoughtfully organized.</p>
   </footer>
 </body>
 </html>
